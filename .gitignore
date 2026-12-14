@@ -1,2 +1,19 @@
-.old/
+# macOS metadata
 .DS_Store
+
+# Archived development files
+.old/
+
+# Distribution build outputs
+/.build/
+
+# Isolated application environment
+/.runtime/
+
+# Build logs
+*.log
+
+# Python test artefacts
+__pycache__/
+*.pyc
+.pytest_cache/
