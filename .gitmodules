@@ -1,0 +1,6 @@
+[submodule "kitty"]
+	path = kitty
+	url = https://github.com/sryeadon/kitty.git
+[submodule "neovim"]
+	path = neovim
+	url = https://github.com/sryeadon/neovim.git
